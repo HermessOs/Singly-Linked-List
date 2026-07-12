@@ -324,7 +324,7 @@ i32 isAmTaken(const Node *head, const i32 am) {
     return 0;
 }
 
-//Ασκήσεις 1,4,5,10
+
 
 int main() {
 
